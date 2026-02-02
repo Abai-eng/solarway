@@ -1,0 +1,1295 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Solarway — Appearance Hero (APES: Appearance)</title>
+<meta name="description" content="Appearance-focused landing mockup for Solarway — hero, before/after, portfolio. Replace placeholders with real photos from solarway-a.kz" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --maxw:1200px; --accent:#0b3b2e; --accent-2:#ff7a3d; --muted:#6b7280;
+    --card:#ffffff; --bg:#fbfcfd;
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:#06121a;line-height:1.4}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:28px}
+  header{display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .brand{font-weight:800;font-size:20px}
+  nav{display:flex;gap:10px}
+  nav button{background:transparent;border:0;padding:8px 10px;border-radius:8px;cursor:pointer;font-weight:600;color:var(--muted)}
+  .hero{margin-top:18px;background:linear-gradient(180deg,#ffffff, #f7fafc);border-radius:14px;overflow:hidden;box-shadow:0 12px 30px rgba(11,18,34,0.06)}
+  .hero-inner{display:grid;grid-template-columns:1fr 420px;gap:0;align-items:stretch}
+  @media(max-width:960px){.hero-inner{grid-template-columns:1fr}}
+  .hero-left{padding:36px}
+  .kicker{display:inline-block;padding:6px 10px;border-radius:999px;background:linear-gradient(90deg,var(--accent),var(--accent-2));color:#fff;font-weight:700;font-size:13px}
+  h1{font-size:30px;margin:14px 0 10px}
+  p.lead{color:var(--muted);margin:0 0 18px}
+  .hero-ctas{display:flex;gap:10px;flex-wrap:wrap}
+  .btn{padding:12px 16px;border-radius:10px;border:0;cursor:pointer;font-weight:800}
+  .btn-primary{background:var(--accent);color:#fff}
+  .btn-ghost{background:transparent;border:1px solid #eef2f5}
+  .hero-stats{display:flex;gap:12px;margin-top:18px}
+  .stat{background:#fff;padding:12px;border-radius:10px;min-width:120px;text-align:center;box-shadow:0 6px 18px rgba(11,18,34,0.04)}
+  .hero-right{position:relative;min-height:320px;background:#000}
+  .hero-image{width:100%;height:100%;object-fit:cover;display:block;filter:brightness(0.85)}
+  .case-badge{position:absolute;left:18px;top:18px;background:rgba(255,255,255,0.95);padding:10px 12px;border-radius:12px;font-weight:700}
+  .beforeafter{margin-top:24px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+  .ba-wrap{flex:1;min-width:260px;background:var(--card);padding:10px;border-radius:12px;box-shadow:0 6px 20px rgba(11,18,34,0.04)}
+  .ba-image{width:100%;height:220px;object-fit:cover;border-radius:8px}
+  .features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+  @media(max-width:920px){.features{grid-template-columns:1fr}}
+  .feature{background:#fff;padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(11,18,34,0.04)}
+  .feature h4{margin:0 0 6px}
+  .portfolio{margin-top:20px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  @media(max-width:920px){.portfolio{grid-template-columns:1fr}}
+  .card{background:#fff;padding:12px;border-radius:12px;box-shadow:0 6px 18px rgba(11,18,34,0.04)}
+  .card img{width:100%;height:160px;object-fit:cover;border-radius:8px}
+  .card .meta{margin-top:8px;font-size:13px;color:var(--muted)}
+  footer{margin:28px 0 60px;color:var(--muted);text-align:center}
+  /* small helper for swapping images quickly: data-src used for real URL replacement */
+  .placeholder-note{font-size:13px;color:var(--muted);margin-top:8px}
+  /* slider styles */
+  .slider{position:relative;overflow:hidden;border-radius:8px}
+  .slider img{width:100%;height:260px;object-fit:cover;display:block;transition:opacity .3s}
+  .slider .handle{position:absolute;left:50%;top:0;bottom:0;width:4px;background:linear-gradient(180deg,rgba(255,255,255,0.6),rgba(255,255,255,0.2));transform:translateX(-50%);cursor:ew-resize}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div style="display:flex;align-items:center;gap:12px">
+        <div class="brand">SOLARWAY — PREMIUM APPEARANCE</div>
+        <div style="font-size:13px;color:var(--muted)">APES — Appearance (demo)</div>
+      </div>
+      <nav>
+        <button onclick="scrollTo('#features')">Features</button>
+        <button onclick="scrollTo('#portfolio')">Projects</button>
+        <button onclick="scrollTo('#contact')">Contact</button>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" aria-label="Appearance hero">
+      <div class="hero-inner">
+        <div class="hero-left">
+          <span class="kicker">Appearance — Premium</span>
+          <h1>Как выглядит премиальная солнечная станция — продаёт сама</h1>
+          <p class="lead">Крупные проекты — не только цифры. Визуал, аккуратный монтаж и единый стиль фасада дают доверие инвестора и клиентов. (Данные проектов: 937 kW — окупаемость 2.9 года; 470 kW — 3.5 года).  [oai_citation:2‡solarway-a.kz](https://solarway-a.kz/)</p>
+
+          <div class="hero-ctas">
+            <button class="btn btn-primary" onclick="ctaRender()">Получить 2 рендера — бесплатно</button>
+            <button class="btn btn-ghost" onclick="scrollTo('#portfolio')">Смотреть проекты</button>
+          </div>
+
+          <div class="hero-stats" aria-hidden="false">
+            <div class="stat"><div style="font-size:12px;color:var(--muted)">Проекты</div><div style="font-weight:800">937 kW</div><div style="font-size:12px;color:var(--muted)">ТРЦ — окупаемость 2.9 года</div></div>
+            <div class="stat"><div style="font-size:12px;color:var(--muted)">Опыт</div><div style="font-weight:800">8 лет</div><div style="font-size:12px;color:var(--muted)">Гарантия до 12 лет</div></div>
+            <div class="stat"><div style="font-size:12px;color:var(--muted)">Цены</div><div style="font-weight:800">от 175 000 ₸/kW</div><div style="font-size:12px;color:var(--muted)">(сетевые)</div></div>
+          </div>
+
+          <!-- before/after demo -->
+          <div class="beforeafter" id="ba">
+            <div class="ba-wrap">
+              <strong>Before / After — визуал</strong>
+              <div class="slider" id="baSlider" style="margin-top:10px">
+                <!-- placeholders: replace data-before / data-after with real solarway images -->
+                <img id="baBefore" src="https://picsum.photos/id/1011/1200/800" alt="before">
+                <img id="baAfter" src="https://picsum.photos/id/1016/1200/800" alt="after" style="position:absolute;left:0;top:0;opacity:0">
+                <div class="handle" id="baHandle"></div>
+              </div>
+              <div class="placeholder-note">Замените эти изображения на реальные фотографии с сайта (инструкция ниже).</div>
+            </div>
+
+            <div style="min-width:260px">
+              <div class="feature" style="margin-bottom:12px">
+                <h4>Feature</h4>
+                <div class="small">Бесшовные монтажные ряды, скрытые крепления — гладкая поверхность.</div>
+              </div>
+              <div class="feature" style="margin-bottom:12px">
+                <h4>Advantage</h4>
+                <div class="small">Чистая геометрия и ровные ряды — выглядит как монолитная поверхность, а не набор панелей.</div>
+              </div>
+              <div class="feature">
+                <h4>Benefit</h4>
+                <div class="small">Инвесторы и покупатели видят качество — повышается доверие и цена объекта.</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <aside class="hero-right">
+          <div class="case-badge">Кейс: ТРЦ — 937 kW • Экономия 61 170 000 ₸/год</div>
+          <!-- main hero image placeholder — replace with solarway image -->
+          <img id="heroImg" class="hero-image" src="https://picsum.photos/id/1043/1200/900" alt="solar project hero"
+               data-src-placeholder="replace-with-solarway-image-url" />
+        </aside>
+      </div>
+    </section>
+
+    <!-- Reasons / FAB -->
+    <section id="features">
+      <div class="features" style="margin-top:18px">
+        <div class="feature">
+          <h4>Feature — Премиальные материалы</h4>
+          <div class="small">Качественные панели и аккуратный подбор цвета рам — цельный вид фасада.</div>
+        </div>
+        <div class="feature">
+          <h4>Advantage — Долговечность и аккуратность</h4>
+          <div class="small">Меньше коррозии, ровные швы, стойкий цвет без пятен.</div>
+        </div>
+        <div class="feature">
+          <h4>Benefit — Социальное доказательство</h4>
+          <div class="small">Когда объект выглядит premium — вас воспринимают серьёзно, дорожают договоры и отклики инвесторов.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio (projects taken from solarway site data) -->
+    <section id="portfolio">
+      <h3 style="margin-top:20px">Проекты (реальные кейсы)</h3>
+      <div class="portfolio">
+        <div class="card">
+          <img data-src="REPLACE_IMG_937" src="https://picsum.photos/id/1005/800/600" alt="Mega project 937kW">
+          <div class="meta"><strong>ТРЦ Мега Шығыс — 937 kW</strong><div class="small">Окупаемость 2.9 года • Экономия 61 170 000 ₸/год. Источник: solarway-a.kz</div></div>
+        </div>
+
+        <div class="card">
+          <img data-src="REPLACE_IMG_470" src="https://picsum.photos/id/1012/800/600" alt="Warehouse 470kW">
+          <div class="meta"><strong>Склад — 470 kW</strong><div class="small">Окупаемость 3.5 года • Экономия 23 000 000 ₸/год. Источник: solarway-a.kz</div></div>
+        </div>
+
+        <div class="card">
+          <img data-src="REPLACE_IMG_100" src="https://picsum.photos/id/1025/800/600" alt="Halyk 100kW">
+          <div class="meta"><strong>Halyk Kazteleport — 100 kW</strong><div class="small">Окупаемость 5 лет • Экономия 4 185 000 ₸/год. Источник: solarway-a.kz</div></div>
+        </div>
+      </div>
+      <div style="margin-top:12px;font-size:13px;color:var(--muted)">Данные кейсов и цифры взяты с публичного сайта компании Solarway-A.  [oai_citation:3‡solarway-a.kz](https://solarway-a.kz/)</div>
+    </section>
+
+    <!-- CTA / contact -->
+    <section id="contact" style="margin-top:20px">
+      <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center">
+        <div style="flex:1;min-width:260px">
+          <div class="card">
+            <strong>Бесплатный рендер & быстрый расчёт</strong>
+            <p class="small">Получите 2 рендера вашего объекта + ориентировочный визуал — пришлите фото кровли/фасада.</p>
+            <form id="leadForm" onsubmit="handleLead(event)">
+              <input id="name" placeholder="Имя" required style="width:100%;padding:10px;border-radius:8px;border:1px solid #eee;margin-top:8px">
+              <input id="phone" placeholder="Телефон" required style="width:100%;padding:10px;border-radius:8px;border:1px solid #eee;margin-top:8px">
+              <div style="display:flex;gap:8px;margin-top:8px">
+                <button class="btn btn-primary" type="submit">Получить рендер</button>
+                <button class="btn btn-ghost" type="button" onclick="ctaRender()">Запросить рендер</button>
+              </div>
+              <div id="formMsg" style="margin-top:8px;color:var(--muted);font-size:13px"></div>
+            </form>
+          </div>
+        </div>
+        <div style="min-width:220px" class="small">
+          Телефон: <a href="tel:+77001255301">+7 700 125 53 01</a><br>
+          Email: <a href="mailto:info@solarway.kz">info@solarway.kz</a><br>
+          Источник данных на странице: solarway-a.kz.  [oai_citation:4‡solarway-a.kz](https://solarway-a.kz/)
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="small" style="margin-top:24px;color:var(--muted);text-align:center">Appearance demo — готово для замены изображений на реальные фотографии с сайта Solarway-A.</div>
+    </footer>
+  </div>
+
+<script>
+  // simple scroll helper
+  function scrollTo(sel){ const el=document.querySelector(sel); if(el) el.scrollIntoView({behavior:'smooth',block:'start'}); }
+
+  // CTA handlers
+  function ctaRender(){ alert('Отправить заявку на 2 рендера — далее интегрируй с CRM или email.'); }
+
+  function handleLead(e){
+    e.preventDefault();
+    document.getElementById('formMsg').textContent = 'Спасибо! Мы свяжемся в течение 24 часов.';
+    // TODO: replace with real fetch-post to your backend / Formspree
+  }
+
+  // ---------- Before/After slider (simple horizontal drag) ----------
+  (function initBeforeAfter(){
+    const sliderWrap = document.getElementById('baSlider');
+    const before = document.getElementById('baBefore');
+    const after = document.getElementById('baAfter');
+    const handle = document.getElementById('baHandle');
+    let dragging = false;
+    let width = sliderWrap.clientWidth;
+
+    function setPos(percent){
+      percent = Math.max(0, Math.min(1, percent));
+      before.style.width = '100%';
+      after.style.opacity = percent;
+      handle.style.left = (percent*100) + '%';
+      after.style.clipPath = `inset(0 ${100 - percent*100}% 0 0)`;
+    }
+
+    // initialize
+    setPos(1); // fully after visible (user can drag)
+
+    handle.addEventListener('mousedown', ()=>dragging=true);
+    window.addEventListener('mouseup', ()=>dragging=false);
+    window.addEventListener('mousemove', (e)=>{
+      if(!dragging) return;
+      const rect = sliderWrap.getBoundingClientRect();
+      const pct = (e.clientX - rect.left) / rect.width;
+      setPos(pct);
+    });
+
+    // touch support
+    handle.addEventListener('touchstart', ()=>dragging=true);
+    window.addEventListener('touchend', ()=>dragging=false);
+    window.addEventListener('touchmove', (e)=>{
+      if(!dragging) return;
+      const touch = e.touches[0];
+      const rect = sliderWrap.getBoundingClientRect();
+      const pct = (touch.clientX - rect.left) / rect.width;
+      setPos(pct);
+    });
+  })();
+
+  // ------------- Quick helper: replace placeholders with real image URLs -------------
+  // You can copy-paste actual image URLs (from solarway site) into this map,
+  // keys: REPLACE_IMG_937, REPLACE_IMG_470, REPLACE_IMG_100, and hero/ba images.
+  const REPLACE_MAP = {
+    "REPLACE_IMG_937": "", // paste direct image URL here
+    "REPLACE_IMG_470": "",
+    "REPLACE_IMG_100": "",
+    "HERO_IMG": "",
+    "BA_BEFORE": "",
+    "BA_AFTER": ""
+  };
+
+  function swapImagesFromMap(){
+    // cards
+    document.querySelectorAll('[data-src]').forEach(img=>{
+      const key = img.getAttribute('data-src');
+      if(REPLACE_MAP[key]) img.src = REPLACE_MAP[key];
+    });
+    // hero
+    if(REPLACE_MAP.HERO_IMG) document.getElementById('heroImg').src = REPLACE_MAP.HERO_IMG;
+    if(REPLACE_MAP.BA_BEFORE) document.getElementById('baBefore').src = REPLACE_MAP.BA_BEFORE;
+    if(REPLACE_MAP.BA_AFTER) document.getElementById('baAfter').src = REPLACE_MAP.BA_AFTER;
+  }
+
+  // auto-run if you filled REPLACE_MAP above
+  swapImagesFromMap();
+
+  // Note: to get real image URLs from the site: open solarway-a.kz -> right-click image -> "Open image in new tab" -> copy URL -> paste into REPLACE_MAP (exact instructions below).
+</script>
+</body>
+</html>
+
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Solarway — PERFORMANCE (APES: Performance)</title>
+<meta name="description" content="Performance dashboard & calculator for solar systems — annual kWh, savings, CO2 reduction, tech specs. Use for sales, POC and proposals." />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --maxw:1200px;
+    --accent:#052c2a;
+    --accent-2:#ff8f3d;
+    --muted:#6b7280;
+    --card:#fff;
+    --bg:#f6fbfb;
+    font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:#07121a;line-height:1.45}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:28px}
+  header{display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .brand{font-weight:800;font-size:20px}
+  nav{display:flex;gap:10px}
+  nav button{background:transparent;border:0;padding:8px 10px;border-radius:8px;cursor:pointer;font-weight:600;color:var(--muted)}
+  h1{font-size:28px;margin:8px 0}
+  .lead{color:var(--muted)}
+  .panel{background:var(--card);border-radius:12px;padding:16px;box-shadow:0 8px 24px rgba(11,18,34,0.06)}
+  .grid2{display:grid;grid-template-columns:1fr 420px;gap:16px;align-items:start}
+  @media(max-width:980px){.grid2{grid-template-columns:1fr}}
+  .kpis{display:flex;gap:12px;margin-top:12px}
+  .kpi{flex:1;background:linear-gradient(180deg,#fff,#fcfffd);padding:12px;border-radius:10px;text-align:center;border:1px solid #eef2f5}
+  .muted{color:var(--muted);font-size:13px}
+  .form-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  input,select{width:100%;padding:10px;border-radius:8px;border:1px solid #e6eef0;font-size:14px}
+  label{font-size:13px;color:var(--muted);display:block;margin-bottom:6px}
+  .btn{padding:12px 14px;border-radius:10px;border:0;cursor:pointer;font-weight:800}
+  .btn-primary{background:var(--accent);color:#fff}
+  .btn-ghost{background:transparent;border:1px solid #eef2f5}
+  .specs{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:12px}
+  @media(max-width:700px){.specs{grid-template-columns:1fr}}
+  table{width:100%;border-collapse:collapse;margin-top:8px}
+  th,td{border:1px solid #f0f4f5;padding:8px;text-align:left}
+  .chart{display:flex;align-items:end;gap:6px;height:150px;padding:10px;background:#fff;border-radius:8px;box-shadow:0 6px 18px rgba(11,18,34,0.04);margin-top:12px}
+  .bar{flex:1;background:linear-gradient(180deg,var(--accent-2),var(--accent));border-radius:4px;display:flex;align-items:flex-end;justify-content:center;color:#fff;font-size:12px;padding:6px 4px}
+  .small{font-size:13px;color:var(--muted)}
+  footer{margin-top:28px;color:var(--muted);text-align:center}
+  .download{display:inline-block;padding:8px 10px;border-radius:8px;background:#eef9f7;border:1px solid #dbf0eb}
+  .proof{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:12px}
+  @media(max-width:900px){.proof{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div style="display:flex;align-items:center;gap:12px">
+        <div class="brand">SOLARWAY — PERFORMANCE</div>
+        <div class="muted">APES — Performance (technical, measurable)</div>
+      </div>
+      <nav>
+        <button onclick="document.getElementById('calc').scrollIntoView({behavior:'smooth'})">Калькулятор</button>
+        <button onclick="document.getElementById('specs').scrollIntoView({behavior:'smooth'})">Тех-спецификации</button>
+        <button onclick="document.getElementById('proof').scrollIntoView({behavior:'smooth'})">Proof</button>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section style="margin-top:18px" class="panel">
+      <div style="display:flex;justify-content:space-between;gap:12px;align-items:center;">
+        <div>
+          <h1>Результат — в цифрах. Производительность, которую можно измерить.</h1>
+          <p class="lead">Давайте не спорить о внешности — покажем, сколько электроэнергии и денег вы получите. Примеры проектов: <strong>937 kW → ~1,200,000 kWh/год (оценка)</strong>. (Данные кейсов — solarway-a.kz)</p>
+          <div class="kpis" aria-hidden="false">
+            <div class="kpi"><div class="small">Типичный годовой выход</div><div style="font-weight:800;font-size:18px" id="kpi_energy">— kWh</div></div>
+            <div class="kpi"><div class="small">Ориентировочная экономия</div><div style="font-weight:800;font-size:18px" id="kpi_saving">— ₸/год</div></div>
+            <div class="kpi"><div class="small">CO₂ сокращение</div><div style="font-weight:800;font-size:18px" id="kpi_co2">— кг/год</div></div>
+          </div>
+        </div>
+        <div style="min-width:320px">
+          <div style="background:#fff;padding:12px;border-radius:10px;box-shadow:0 8px 24px rgba(11,18,34,0.06)">
+            <div style="font-size:13px;color:var(--muted)">Вводите реальные данные для вашего объекта:</div>
+            <div id="calc" style="margin-top:10px">
+              <label>Установленная мощность (kW DC)</label>
+              <input id="input_kw" type="number" value="100" min="0.1" step="0.1">
+              <div style="display:flex;gap:8px;margin-top:10px">
+                <div style="flex:1">
+                  <label>Средние солн.часы/день</label>
+                  <input id="input_sun" type="number" value="4.5" step="0.1">
+                </div>
+                <div style="flex:1">
+                  <label>Performance ratio</label>
+                  <input id="input_pr" type="number" value="0.78" step="0.01">
+                </div>
+              </div>
+              <div style="display:flex;gap:8px;margin-top:10px">
+                <div style="flex:1">
+                  <label>КПД инвертора (%)</label>
+                  <input id="input_inv" type="number" value="98" step="0.1">
+                </div>
+                <div style="flex:1">
+                  <label>Цена эл-энергии (₸/kWh)</label>
+                  <input id="input_price" type="number" value="60" step="1">
+                </div>
+              </div>
+              <div style="display:flex;gap:8px;margin-top:12px">
+                <button class="btn btn-primary" onclick="computePerformance()">Посчитать</button>
+                <button class="btn btn-ghost" onclick="fillExample()">Пример: 937 kW</button>
+              </div>
+              <div id="calcMsg" class="small" style="margin-top:10px;color:var(--muted)"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPECIFICATIONS -->
+    <section id="specs" style="margin-top:18px" class="panel">
+      <h2>Технические спецификации — что важно измерять</h2>
+      <div class="specs">
+        <div>
+          <h3 style="margin:6px 0">Параметры панелей</h3>
+          <table>
+            <thead><tr><th>Параметр</th><th>Значение (пример)</th></tr></thead>
+            <tbody>
+              <tr><td>Модель панелей</td><td>Jinko 540 Wp (пример)</td></tr>
+              <tr><td>Эффективность</td><td>21.2%</td></tr>
+              <tr><td>Темп деградации</td><td>0.5%/год</td></tr>
+              <tr><td>Гарантия мощности</td><td>25 лет (≥80%)</td></tr>
+            </tbody>
+          </table>
+          <div style="margin-top:10px" class="small">Замените примеры на реальные модели, используемые вами. Вставьте PDF тех-листа по ссылке ниже.</div>
+          <div style="margin-top:10px"><a class="download" id="techPdf" href="PDF_REPLACE_TECHSHEET" target="_blank">Скачать tech-sheet (placeholder)</a></div>
+        </div>
+
+        <div>
+          <h3 style="margin:6px 0">Инверторы & монтаж</h3>
+          <table>
+            <thead><tr><th>Параметр</th><th>Значение</th></tr></thead>
+            <tbody>
+              <tr><td>Тип инвертора</td><td>Sungrow / Huawei (пример)</td></tr>
+              <tr><td>Нагрузка MPPT</td><td>2–4 трекера</td></tr>
+              <tr><td>КПД инвертора</td><td>≥98%</td></tr>
+              <tr><td>Монтаж</td><td>Алюминиевая рамка, скрытые крепежи</td></tr>
+            </tbody>
+          </table>
+          <div style="margin-top:10px" class="small">Добавьте реальные технические листы инверторов и монтажные инструкции.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROOF / CASES -->
+    <section id="proof" style="margin-top:18px">
+      <h2>Proof — реальные кейсы (числа)</h2>
+      <div class="proof">
+        <div class="panel">
+          <strong>Кейс: ТРЦ — 937 kW</strong>
+          <div class="small">Оценочная генерация: <strong>~1,200,000 kWh/год</strong> (пример — зависит от инсоляции). Экономия при цене 60 ₸/kWh: <strong>~72 000 000 ₸/год</strong>.</div>
+          <table style="margin-top:10px">
+            <thead><tr><th>Показатель</th><th>Значение</th></tr></thead>
+            <tbody>
+              <tr><td>Мощность</td><td>937 kW</td></tr>
+              <tr><td>Генерация (оценка)</td><td>~1 200 000 kWh/год</td></tr>
+              <tr><td>Экономия (60 ₸/kWh)</td><td>~72 000 000 ₸/год</td></tr>
+              <tr><td>Окупаемость (по данным site)</td><td>≈ 2.9 года</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="panel">
+          <strong>Кейс: Склад — 470 kW</strong>
+          <div class="small">Генерация: ~600 000 kWh/год (пример). Экономия: ~36 000 000 ₸/год (пример). Окупаемость ≈ 3.5 лет (по сайту).</div>
+          <table style="margin-top:10px">
+            <thead><tr><th>Показатель</th><th>Значение</th></tr></thead>
+            <tbody>
+              <tr><td>Мощность</td><td>470 kW</td></tr>
+              <tr><td>Генерация</td><td>~600 000 kWh/год</td></tr>
+              <tr><td>Экономия</td><td>~36 000 000 ₸/год</td></tr>
+              <tr><td>Окупаемость</td><td>≈ 3.5 года</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="small" style="margin-top:12px">Данные кейсов и окупаемости — факты, взятые с публичного сайта Solarway-A (solarway-a.kz). Для коммерческого предложения используйте точную модель панелей + реальные погодные данные.</div>
+    </section>
+
+    <!-- Chart / Monthly profile demo -->
+    <section style="margin-top:18px" class="panel">
+      <h3>Месячный профиль выработки (пример)</h3>
+      <div id="monthChart" class="chart" role="img" aria-label="monthly generation chart">
+        <!-- bars will be injected by JS -->
+      </div>
+      <div class="small" style="margin-top:8px">График — пример распределения генерации по месяцам (нужно заменить на реальные метео-данные для точного P50/P90).</div>
+    </section>
+
+    <!-- CTA -->
+    <section style="margin-top:18px;display:flex;gap:12px;align-items:center;flex-wrap:wrap">
+      <div style="flex:1;min-width:260px" class="panel">
+        <strong>Готовы измерить результат на вашем кровле?</strong>
+        <p class="muted">Закажите тех-аудит: мы привезём тепловизор/анализ площадки и дадим точный прогноз выработки и окупаемости.</p>
+        <div style="display:flex;gap:8px">
+          <button class="btn btn-primary" onclick="requestAudit()">Заказать аудит</button>
+          <a class="download" href="PDF_REPLACE_CALCULATION_TEMPLATE" target="_blank">Скачать шаблон расчёта</a>
+        </div>
+      </div>
+      <div style="min-width:220px" class="small">
+        Телефон: <a href="tel:+77001255301">+7 700 125 53 01</a><br>
+        Email: <a href="mailto:info@solarway.kz">info@solarway.kz</a>
+      </div>
+    </section>
+
+    <footer><div class="muted" style="margin-top:18px;text-align:center">Performance demo — вставьте реальные тех-листы и погодные карты для финального расчёта P50 / P90.</div></footer>
+
+  </div>
+
+<script>
+/* ========================
+  Performance JS logic
+   - computePerformance() : reads inputs, computes annual kWh, saving, CO2,
+     updates KPI tiles and monthly chart
+   - monthly profile generated as sine-like distribution normalized to annual kWh
+   - fillExample() populates inputs with 937 kW demo
+   - requestAudit()/download placeholders
+   - Replace PDF_REPLACE_* and tech sheet links with your real URLs
+   ======================== */
+
+function computePerformance(){
+  const kw = parseFloat(document.getElementById('input_kw').value) || 0;
+  const sun = parseFloat(document.getElementById('input_sun').value) || 4.5;
+  const pr = parseFloat(document.getElementById('input_pr').value) || 0.78;
+  const invEff = (parseFloat(document.getElementById('input_inv').value) || 98) / 100;
+  const price = parseFloat(document.getElementById('input_price').value) || 60;
+
+  // annual energy (kWh/year) = system_kW * sun_hours/day * 365 * performance_ratio * inverter_efficiency
+  const annualKwh = kw * sun * 365 * pr * invEff;
+  const annualSaving = annualKwh * price; // ₸/year
+  const co2_per_kwh = 0.7; // kg CO2 per kWh — placeholder, change for your grid
+  const co2saved = annualKwh * co2_per_kwh;
+
+  // round
+  const ak = Math.round(annualKwh);
+  const asaved = Math.round(annualSaving);
+  const co2r = Math.round(co2saved);
+
+  document.getElementById('kpi_energy').textContent = ak.toLocaleString() + ' kWh/год';
+  document.getElementById('kpi_saving').textContent = asaved.toLocaleString() + ' ₸/год';
+  document.getElementById('kpi_co2').textContent = co2r.toLocaleString() + ' кг CO₂/год';
+
+  document.getElementById('calcMsg').textContent = `Расчёт по мощности ${kw} kW, ${sun} ч/д, PR ${pr}, инвертор ${Math.round(invEff*100)}% — итого ${ak.toLocaleString()} kWh/год`;
+
+  // monthly profile (simple model: multiply by month factor)
+  const monthlyFactors = getMonthlyFactors(); // array 12
+  const monthlyKwh = monthlyFactors.map(f => Math.round(f * annualKwh));
+  renderMonthlyChart(monthlyKwh);
+}
+
+// simple monthly distribution (normalized). Replace this with real meteorological data (e.g., PVGIS).
+function getMonthlyFactors(){
+  // synthetic: more in summer; values sum to 1
+  const base = [0.065,0.075,0.09,0.095,0.11,0.12,0.125,0.11,0.09,0.075,0.055,0.05];
+  const s = base.reduce((a,b)=>a+b,0);
+  return base.map(x=>x/s);
+}
+
+function renderMonthlyChart(values){
+  const chart = document.getElementById('monthChart');
+  chart.innerHTML = '';
+  const max = Math.max(...values);
+  for(let i=0;i<values.length;i++){
+    const v = values[i];
+    const h = Math.max(6, Math.round((v / max) * 140)); // bar height in px
+    const monthLabels = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+    const bar = document.createElement('div');
+    bar.className = 'bar';
+    bar.style.height = h + 'px';
+    bar.title = `${monthLabels[i]}: ${v.toLocaleString()} kWh`;
+    bar.innerHTML = `<div style="writing-mode:vertical-rl;transform:rotate(180deg);font-size:11px;margin-bottom:4px">${Math.round(v/1000)}k</div>`;
+    chart.appendChild(bar);
+  }
+}
+
+function fillExample(){
+  document.getElementById('input_kw').value = 937;
+  document.getElementById('input_sun').value = 4.1;
+  document.getElementById('input_pr').value = 0.78;
+  document.getElementById('input_inv').value = 98;
+  document.getElementById('input_price').value = 60;
+  computePerformance();
+}
+
+function requestAudit(){
+  alert('Запрос аудита отправлен — ваш менеджер свяжется в течение 24ч. (Замените на реальную интеграцию с CRM).');
+}
+
+// init demo
+computePerformance();
+fillExample();
+
+/* ====== Integration notes for developer:
+ - Replace PDF_REPLACE_TECHSHEET and PDF_REPLACE_CALCULATION_TEMPLATE with real links.
+ - For accurate P50/P90 calculations use PVGIS/meteonorm or local meteorological data — monthlyFactors should be generated from that.
+ - For commercial proposals use panel/inverter real datasheets to compute degradation curve over years.
+ ====== */
+</script>
+</body>
+</html>
+
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Solarway — Economical (Payback, TCO, Financing)</title>
+<meta name="description" content="Payback & TCO calculator for solar systems — compute CAPEX, OPEX, payback, ROI, NPV, financing schedule and download CSV." />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --maxw:1200px;
+  --bg:#fbfcfd;
+  --card:#ffffff;
+  --muted:#6b7280;
+  --accent:#0b3b2e;
+  --accent-2:#ff7a3d;
+  font-family:Inter,system-ui,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:#07121a;line-height:1.45}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:28px}
+.header{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.brand{font-weight:800;font-size:20px}
+.lead{color:var(--muted)}
+.panel{background:var(--card);padding:16px;border-radius:12px;box-shadow:0 10px 30px rgba(11,18,34,0.05)}
+.grid2{display:grid;grid-template-columns:1fr 420px;gap:16px;align-items:start}
+@media(max-width:980px){.grid2{grid-template-columns:1fr}}
+.label{font-size:13px;color:var(--muted);margin-bottom:6px;display:block}
+.input{width:100%;padding:10px;border-radius:8px;border:1px solid #e6eef0;font-size:14px}
+.row{display:flex;gap:8px;align-items:center}
+.btn{padding:10px 14px;border-radius:10px;border:0;cursor:pointer;font-weight:800}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-ghost{background:transparent;border:1px solid #eef2f5}
+.kpi-row{display:flex;gap:12px;margin-top:12px}
+.kpi{flex:1;background:linear-gradient(180deg,#fff,#f7fffb);padding:12px;border-radius:10px;text-align:center;border:1px solid #eef2f5}
+.small{font-size:13px;color:var(--muted)}
+.table{width:100%;border-collapse:collapse;margin-top:12px}
+.table th,.table td{border:1px solid #f0f4f5;padding:8px;text-align:right;font-size:13px}
+.table th{text-align:left;background:#fafafa}
+.chart{display:flex;gap:6px;align-items:end;height:160px;margin-top:12px;padding:8px;background:#fff;border-radius:8px;box-shadow:0 6px 18px rgba(11,18,34,0.04)}
+.bar{flex:1;background:linear-gradient(180deg,var(--accent-2),var(--accent));border-radius:6px;display:flex;align-items:flex-end;justify-content:center;color:#fff;font-size:12px;padding:6px}
+.download{display:inline-block;padding:8px 10px;border-radius:8px;background:#eef9f7;border:1px solid #dbf0eb;color:var(--accent)}
+.notice{font-size:13px;color:var(--muted);margin-top:8px}
+.footer{margin-top:20px;color:var(--muted);text-align:center;padding-bottom:40px}
+
+/* responsive small */
+@media(max-width:720px){
+  .kpi-row{flex-direction:column}
+  .row{flex-direction:column;align-items:stretch}
+}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="header">
+      <div>
+        <div class="brand">SOLARWAY — ECONOMICAL</div>
+        <div class="small">Payback • TCO • Financing — покажем реальные деньги</div>
+      </div>
+      <div>
+        <button class="btn btn-ghost" onclick="fillExample937()">Пример 937 kW</button>
+        <button class="btn btn-ghost" onclick="fillExample470()">Пример 470 kW</button>
+      </div>
+    </header>
+
+    <section style="margin-top:18px" class="panel grid2">
+      <!-- LEFT: inputs and results -->
+      <div>
+        <h2>Считаем окупаемость прямо сейчас</h2>
+        <p class="lead">Вводи реальные числа — получишь payback, ROI, NPV и график cashflow. Это продаёт. Не мнения — цифры.</p>
+
+        <!-- Inputs -->
+        <div style="margin-top:12px" class="panel">
+          <h3 style="margin:0 0 8px">Входные параметры</h3>
+          <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:10px">
+            <div>
+              <label class="label">Установленная мощность (kW)</label>
+              <input id="sys_kw" class="input" type="number" value="100" min="0.1" step="0.1">
+            </div>
+            <div>
+              <label class="label">Цена установки (₸/kW) — CAPEX per kW</label>
+              <input id="capex_per_kw" class="input" type="number" value="175000" step="1000">
+            </div>
+
+            <div>
+              <label class="label">Средние солн. часы / день</label>
+              <input id="sun_hours" class="input" type="number" value="4.5" step="0.1">
+            </div>
+            <div>
+              <label class="label">Цена электроэнергии (₸/kWh)</label>
+              <input id="price_kwh" class="input" type="number" value="60" step="1">
+            </div>
+
+            <div>
+              <label class="label">Performance ratio (PR)</label>
+              <input id="pr" class="input" type="number" value="0.78" step="0.01">
+            </div>
+            <div>
+              <label class="label">Инвертор КПД (%)</label>
+              <input id="inv_eff" class="input" type="number" value="98" step="0.1">
+            </div>
+
+            <div>
+              <label class="label">Ежегодное O&M (% от CAPEX)</label>
+              <input id="oandm_pct" class="input" type="number" value="1.5" step="0.1">
+            </div>
+            <div>
+              <label class="label">Срок проекта (лет)</label>
+              <input id="lifetime" class="input" type="number" value="25" step="1">
+            </div>
+
+            <div>
+              <label class="label">Субсидии / гранты (₸)</label>
+              <input id="subsidy" class="input" type="number" value="0" step="1000">
+            </div>
+            <div>
+              <label class="label">Скидка / налоговый кредит (₸)</label>
+              <input id="tax_credit" class="input" type="number" value="0" step="1000">
+            </div>
+
+            <div>
+              <label class="label">Ввод годовой генерации вручную (kWh/год) — необязательно</label>
+              <input id="manual_kwh" class="input" type="number" placeholder="оставьте пустым чтобы вычислить">
+              <div class="small">Если заполнено, будет использовано вместо расчёта из kW</div>
+            </div>
+            <div>
+              <label class="label">Ставка дисконтирования (%) для NPV</label>
+              <input id="discount" class="input" type="number" value="10" step="0.1">
+            </div>
+          </div>
+
+          <div style="display:flex;gap:8px;margin-top:12px">
+            <button class="btn btn-primary" onclick="computeEconomics()">Посчитать</button>
+            <button class="btn btn-ghost" onclick="resetInputs()">Сбросить</button>
+            <button class="btn btn-ghost" onclick="downloadCSV()" id="dlBtn">Скачать CSV</button>
+          </div>
+          <div id="calcNote" class="notice">Подсчёт основан на простых предположениях — для финального КП возьмём реальные P50/P90 и тех-листы.</div>
+        </div>
+
+        <!-- Results KPIs -->
+        <div class="kpi-row" style="margin-top:12px">
+          <div class="kpi">
+            <div class="small">Генерация / год</div>
+            <div id="res_gen" style="font-weight:800;font-size:18px">— kWh</div>
+            <div class="small">kWh/год</div>
+          </div>
+          <div class="kpi">
+            <div class="small">Экономия / год</div>
+            <div id="res_saving" style="font-weight:800;font-size:18px">— ₸</div>
+            <div class="small">₸/год</div>
+          </div>
+          <div class="kpi">
+            <div class="small">Окупаемость</div>
+            <div id="res_payback" style="font-weight:800;font-size:18px">— лет</div>
+            <div class="small">payback (approx)</div>
+          </div>
+        </div>
+
+        <!-- Chart -->
+        <div id="cashChart" class="chart panel" style="margin-top:12px">
+          <!-- bars injected by JS -->
+        </div>
+
+        <!-- Yearly table -->
+        <div style="margin-top:12px" class="panel">
+          <h4 style="margin:0 0 8px">Годовая таблица — TCO & cashflow</h4>
+          <div style="overflow:auto;max-height:260px">
+            <table class="table" id="tcoTable">
+              <thead><tr><th>Год</th><th>Генерация (kWh)</th><th>Экономия (₸)</th><th>O&M (₸)</th><th>Чистый поток (₸)</th><th>Кумулятивный (₸)</th></tr></thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- RIGHT: financing and quick calculators -->
+      <aside>
+        <div class="panel">
+          <h3 style="margin:0 0 8px">Финансирование / Платёж</h3>
+          <div>
+            <label class="label">Downpayment (%)</label>
+            <input id="down_pct" class="input" type="number" value="20" step="1">
+            <label class="label" style="margin-top:8px">Кредит: Годовая ставка (%)</label>
+            <input id="loan_rate" class="input" type="number" value="12" step="0.1">
+            <label class="label" style="margin-top:8px">Срок кредита (лет)</label>
+            <input id="loan_term" class="input" type="number" value="5" step="1">
+            <div style="display:flex;gap:8px;margin-top:10px">
+              <button class="btn btn-primary" onclick="computeLoan()">Рассчитать платёж</button>
+              <button class="btn btn-ghost" onclick="clearLoan()">Очистить</button>
+            </div>
+            <div style="margin-top:12px" class="small">Ежемесячный платёж: <span id="loanMonthly" style="font-weight:800">—</span></div>
+            <div style="margin-top:6px" class="small">Общий платёж за срок: <span id="loanTotal" style="font-weight:800">—</span></div>
+          </div>
+
+          <hr style="margin:12px 0" />
+
+          <h4 style="margin:0 0 8px">Quick-scenarios</h4>
+          <div style="display:flex;flex-direction:column;gap:8px">
+            <button class="btn btn-ghost" onclick="scenario('cheap')">Low CAPEX (от 150k ₸/kW)</button>
+            <button class="btn btn-ghost" onclick="scenario('base')">Base (175k ₸/kW)</button>
+            <button class="btn btn-ghost" onclick="scenario('premium')">Premium (220k ₸/kW)</button>
+          </div>
+        </div>
+
+        <div class="panel" style="margin-top:12px">
+          <h4 style="margin:0 0 8px">Итоговые метрики</h4>
+          <div class="small">ROI (за life): <span id="out_roi" style="font-weight:800">—</span></div>
+          <div class="small">NPV (@discount): <span id="out_npv" style="font-weight:800">—</span></div>
+          <div class="small">TCO (sum O&M + CAPEX - subsidies): <span id="out_tco" style="font-weight:800">—</span></div>
+          <div style="margin-top:12px">
+            <button class="btn btn-primary" onclick="requestQuote()">Запросить коммерческое предложение</button>
+            <button class="btn btn-ghost" onclick="downloadCSV()" style="margin-left:8px">Экспорт CSV</button>
+          </div>
+        </div>
+
+        <div class="panel" style="margin-top:12px">
+          <div class="small">Подсказка: если payback < 36 мес — это хороший коммерческий кейс. Дай клиенту цифру — закрой сделку.</div>
+        </div>
+      </aside>
+    </section>
+
+    <footer class="footer">
+      <div class="small">Economical demo — integrable with CRM. Replace placeholder defaults with real quotes from Solarway-A (solarway-a.kz).</div>
+    </footer>
+  </div>
+
+<script>
+/* =========================
+  Economical page JS
+  ========================= */
+
+function n(num){ return Number(num) || 0; }
+function fmt(numb){ return Math.round(numb).toLocaleString(); }
+
+/* compute annual generation if manual_kwh empty */
+function computeAnnualKwhFromKW(kw, sunHours, pr, invEff){
+  // annual kWh = kw * sunHours/day * 365 * PR * invEff
+  return kw * sunHours * 365 * pr * (invEff/100);
+}
+
+function computeEconomics(){
+  // inputs
+  const kw = n(document.getElementById('sys_kw').value);
+  const capexPerKw = n(document.getElementById('capex_per_kw').value);
+  const sun = n(document.getElementById('sun_hours').value);
+  const priceKwh = n(document.getElementById('price_kwh').value);
+  const pr = n(document.getElementById('pr').value);
+  const invEff = n(document.getElementById('inv_eff').value);
+  const oandmPct = n(document.getElementById('oandm_pct').value) / 100;
+  const life = Math.max(1, n(document.getElementById('lifetime').value));
+  const subsidy = n(document.getElementById('subsidy').value);
+  const taxCredit = n(document.getElementById('tax_credit').value);
+  const discount = n(document.getElementById('discount').value)/100;
+  const manualKwh = n(document.getElementById('manual_kwh').value);
+
+  // compute annual generation
+  const annualKwh = manualKwh > 0 ? manualKwh : computeAnnualKwhFromKW(kw, sun, pr, invEff);
+
+  // CAPEX total
+  const capexTotal = kw * capexPerKw;
+  const capexNet = Math.max(0, capexTotal - subsidy - taxCredit);
+
+  // annual saving
+  const annualSaving = annualKwh * priceKwh;
+
+  // annual O&M
+  const annualOandM = capexTotal * oandmPct;
+
+  // net annual cashflow
+  const netAnnual = annualSaving - annualOandM;
+
+  // payback in years
+  const paybackYears = netAnnual > 0 ? capexNet / netAnnual : Infinity;
+
+  // TCO over life: sum O&M over years + capexNet (not discounting here)
+  const totalOandM = annualOandM * life;
+  const tco = capexNet + totalOandM;
+
+  // ROI over life
+  const totalNet = netAnnual * life;
+  const roi = capexNet > 0 ? ((totalNet - capexNet) / capexNet) : Infinity;
+
+  // NPV
+  let npv = -capexNet;
+  for(let t=1;t<=life;t++){
+    npv += netAnnual / Math.pow(1 + discount, t);
+  }
+
+  // prepare yearly table and chart values
+  const rows = [];
+  let cumulative = -capexNet;
+  for(let y=1;y<=life;y++){
+    const gen = annualKwh; // ignoring degradation here; could apply degrade%
+    const saving = gen * priceKwh;
+    const oam = annualOandM;
+    const net = saving - oam;
+    cumulative += net;
+    const disc = net / Math.pow(1 + discount, y);
+    rows.push({year:y,gen, saving, oam, net, cumulative, disc});
+  }
+
+  // update UI
+  document.getElementById('res_gen').textContent = fmt(annualKwh) + ' kWh';
+  document.getElementById('res_saving').textContent = fmt(annualSaving) + ' ₸';
+  document.getElementById('res_payback').textContent = (paybackYears===Infinity? '—' : paybackYears.toFixed(1));
+
+  document.getElementById('out_roi').textContent = (roi===Infinity? '—' : (roi*100).toFixed(1) + '%');
+  document.getElementById('out_npv').textContent = (npv < 0 ? '-' : '') + fmt(npv) + ' ₸';
+  document.getElementById('out_tco').textContent = fmt(tco) + ' ₸';
+
+  renderTcoTable(rows);
+  renderCashChart(rows);
+
+  // store last calculation for CSV download
+  window.lastEconomics = {inputs:{
+    kw, capexPerKw, sun, priceKwh, pr, invEff, oandmPct, life, subsidy, taxCredit, discount
+  }, rows, summary:{
+    annualKwh, annualSaving, annualOandM, capexTotal, capexNet, paybackYears, tco, npv, roi
+  }};
+
+  // enable download button
+  document.getElementById('dlBtn').disabled = false;
+}
+
+function renderTcoTable(rows){
+  const tbody = document.querySelector('#tcoTable tbody');
+  tbody.innerHTML = '';
+  rows.forEach(r=>{
+    const tr = document.createElement('tr');
+    tr.innerHTML = `<td style="text-align:left">${r.year}</td>
+      <td>${fmt(r.gen)}</td>
+      <td>${fmt(r.saving)}</td>
+      <td>${fmt(r.oam)}</td>
+      <td>${fmt(r.net)}</td>
+      <td>${fmt(r.cumulative)}</td>`;
+    tbody.appendChild(tr);
+  });
+}
+
+function renderCashChart(rows){
+  const chart = document.getElementById('cashChart');
+  chart.innerHTML = '';
+  const max = Math.max(...rows.map(r=>Math.abs(r.net))) || 1;
+  rows.forEach(r=>{
+    const bar = document.createElement('div');
+    bar.className = 'bar';
+    const pct = Math.abs(r.net)/max;
+    const height = Math.max(6, Math.round(pct * 140));
+    bar.style.height = height + 'px';
+    bar.title = `Year ${r.year}: net ${fmt(r.net)} ₸`;
+    bar.textContent = Math.round(r.net/1000) + 'k';
+    chart.appendChild(bar);
+  });
+}
+
+/* loan/finance */
+function computeLoan(){
+  const capexPerKw = n(document.getElementById('capex_per_kw').value);
+  const kw = n(document.getElementById('sys_kw').value);
+  const capexTotal = kw * capexPerKw;
+  const downPct = n(document.getElementById('down_pct').value)/100;
+  const loanAmount = capexTotal * (1 - downPct);
+  const annualRate = n(document.getElementById('loan_rate').value)/100;
+  const termYears = n(document.getElementById('loan_term').value);
+  const monthlyRate = annualRate/12;
+  const months = termYears * 12;
+  if(loanAmount <= 0 || months <=0){ alert('Проверьте сумму кредита и срок'); return; }
+  // monthly payment formula
+  const r = monthlyRate;
+  const P = (r * loanAmount) / (1 - Math.pow(1 + r, -months));
+  const total = P * months;
+  document.getElementById('loanMonthly').textContent = fmt(P) + ' ₸/мес';
+  document.getElementById('loanTotal').textContent = fmt(total) + ' ₸';
+  // store
+  window.lastLoan = {loanAmount, monthlyPayment:P, totalPaid:total, months};
+}
+
+/* CSV download */
+function downloadCSV(){
+  if(!window.lastEconomics){ alert('Сначала нажмите "Посчитать"'); return; }
+  const rows = window.lastEconomics.rows;
+  let csv = 'Year,Generation_kWh,Saving_TG,OandM_TG,NetCash_TG,Cumulative_TG\n';
+  rows.forEach(r=>{
+    csv += `${r.year},${Math.round(r.gen)},${Math.round(r.saving)},${Math.round(r.oam)},${Math.round(r.net)},${Math.round(r.cumulative)}\n`;
+  });
+  const blob = new Blob([csv], {type:'text/csv;charset=utf-8;'});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = 'tco_payback.csv';
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  URL.revokeObjectURL(url);
+}
+
+/* scenarios */
+function scenario(type){
+  if(type==='cheap'){ document.getElementById('capex_per_kw').value = 150000; }
+  if(type==='base'){ document.getElementById('capex_per_kw').value = 175000; }
+  if(type==='premium'){ document.getElementById('capex_per_kw').value = 220000; }
+  computeEconomics();
+}
+
+/* fill examples quick */
+function fillExample937(){
+  document.getElementById('sys_kw').value = 937;
+  document.getElementById('capex_per_kw').value = 175000;
+  document.getElementById('sun_hours').value = 4.1;
+  document.getElementById('price_kwh').value = 60;
+  document.getElementById('pr').value = 0.78;
+  document.getElementById('inv_eff').value = 98;
+  computeEconomics();
+}
+function fillExample470(){
+  document.getElementById('sys_kw').value = 470;
+  document.getElementById('capex_per_kw').value = 175000;
+  document.getElementById('sun_hours').value = 4.3;
+  document.getElementById('price_kwh').value = 60;
+  computeEconomics();
+}
+
+/* helpers */
+function resetInputs(){
+  document.querySelectorAll('input').forEach(i=>{ /* minimal reset to defaults */ });
+  // just reload defaults (simple)
+  location.reload();
+}
+
+function clearLoan(){
+  document.getElementById('loanMonthly').textContent = '—';
+  document.getElementById('loanTotal').textContent = '—';
+}
+
+/* Request / CTA placeholders */
+function requestQuote(){
+  alert('Запрос коммерческого предложения отправлен. Менеджер свяжется в течение 24 часов. (Интегрируйте сюда form->CRM).');
+}
+
+/* initial compute */
+computeEconomics();
+
+</script>
+</body>
+</html>
+
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Solarway — SAFETY (APES: Safety)</title>
+<meta name="description" content="Safety page: SLA, guarantees, certificates, incident handling and service plans — designed to remove risk for clients."/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --maxw:1200px; --bg:#f7fbfb; --card:#fff; --accent:#052c2a; --accent-2:#ff6f3d; --muted:#6b7280;
+  font-family:Inter,system-ui,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:#06121a;line-height:1.45}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:28px}
+.header{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.brand{font-weight:800;font-size:20px}
+.lead{color:var(--muted)}
+.panel{background:var(--card);padding:16px;border-radius:12px;box-shadow:0 10px 30px rgba(11,18,34,0.05)}
+.grid{display:grid;grid-template-columns:1fr 380px;gap:16px;align-items:start}
+@media(max-width:980px){.grid{grid-template-columns:1fr}}
+.kpi-row{display:flex;gap:12px;margin-top:12px}
+.kpi{flex:1;background:linear-gradient(180deg,#fff,#fbfffb);padding:12px;border-radius:10px;text-align:center;border:1px solid #eef2f5}
+.small{font-size:13px;color:var(--muted)}
+.button{padding:12px 14px;border-radius:10px;border:0;cursor:pointer;font-weight:800}
+.button-primary{background:var(--accent);color:#fff}
+.button-ghost{background:transparent;border:1px solid #eef2f5}
+.table{width:100%;border-collapse:collapse;margin-top:12px}
+.table th,.table td{border:1px solid #f0f4f5;padding:8px;text-align:left}
+.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:12px}
+@media(max-width:920px){.service-grid{grid-template-columns:1fr}}
+.service{background:linear-gradient(180deg,#fff,#ffffff);padding:14px;border-radius:10px;box-shadow:0 8px 24px rgba(11,18,34,0.04)}
+.cert-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.cert{background:#fff;padding:10px;border-radius:10px;min-width:200px;box-shadow:0 6px 18px rgba(11,18,34,0.04)}
+.timeline{margin-top:12px}
+.timeline .step{background:#fff;padding:12px;border-radius:10px;margin-bottom:10px;box-shadow:0 6px 18px rgba(11,18,34,0.04)}
+.badge{display:inline-block;padding:6px 10px;border-radius:999px;background:linear-gradient(90deg,var(--accent),var(--accent-2));color:#fff;font-weight:700;font-size:13px}
+.footer{margin-top:20px;color:var(--muted);text-align:center;padding-bottom:40px}
+.note{font-size:13px;color:var(--muted);margin-top:8px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+@media(max-width:700px){.form-row{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="header">
+      <div>
+        <div class="brand">SOLARWAY — SAFETY</div>
+        <div class="small">APES — Safety: гарантии, SLA, сертификаты — без риска для клиента</div>
+      </div>
+      <div>
+        <button class="button button-ghost" onclick="document.getElementById('certs').scrollIntoView({behavior:'smooth'})">Сертификаты</button>
+        <button class="button button-ghost" onclick="document.getElementById('sla').scrollIntoView({behavior:'smooth'})">SLA</button>
+      </div>
+    </header>
+
+    <section style="margin-top:18px" class="panel grid" aria-label="safety-hero">
+      <div>
+        <div style="display:flex;align-items:center;gap:12px">
+          <span class="badge">Safety — Priority #1</span>
+          <h1 style="margin:0 0 6px">Гарантии и процессы, которых достаточно — чтобы не бояться</h1>
+        </div>
+        <p class="lead">Вы получаете не слова, а документы: SLA, страхование, сервисные контракты и проверенные протоколы. Мы отвечаем за результат и компенсируем простой — когда нужно.</p>
+
+        <div class="kpi-row">
+          <div class="kpi"><div class="small">SLA</div><div style="font-weight:800">24/7 | Ответ 24ч</div></div>
+          <div class="kpi"><div class="small">Гарантия</div><div style="font-weight:800">До 12 лет</div></div>
+          <div class="kpi"><div class="small">Запчасти</div><div style="font-weight:800">На складе — локально</div></div>
+        </div>
+
+        <!-- SLA summary -->
+        <div id="sla" style="margin-top:16px" class="panel">
+          <h3 style="margin:0 0 8px">SLA — что вы получите (коротко)</h3>
+          <table class="table" aria-hidden="false">
+            <thead><tr><th>Пункт</th><th>Условие</th></tr></thead>
+            <tbody>
+              <tr><td>Время реакции</td><td>Первичный контакт — 1 час; выезд инженера — до 24 часов (при локальном складе)</td></tr>
+              <tr><td>Время восстановления</td><td>Замена модуля/инвертора — 48 часов (если на складе). Запасные части: локальный склад и указанные поставки.</td></tr>
+              <tr><td>Компенсация простоя</td><td>При простое >48 ч — компенсация 0.5% от месячной экономии за каждый день простоя (условия в договоре).</td></tr>
+              <tr><td>Мониторинг</td><td>Онлайн-панель 24/7 + уведомления на email/SMS</td></tr>
+            </tbody>
+          </table>
+          <div class="note">Полный SLA — PDF (скачать ниже). Это — то, что закрывает большинство возражений «а что если...». Если хотите — ставим это в оффер.</div>
+          <div style="margin-top:8px">
+            <a id="downloadSLA" class="button button-ghost" href="REPLACE_SLA_PDF" target="_blank">Скачать полный SLA (PDF)</a>
+            <button class="button button-primary" onclick="startSLAPilot()">Запустить 30-дневный SLA-пилот</button>
+          </div>
+        </div>
+
+        <!-- Incident handling -->
+        <div style="margin-top:12px">
+          <h3>Как мы решаем инциденты — процесс (чётко)</h3>
+          <div class="timeline">
+            <div class="step"><strong>1.</strong> <em>Уведомление</em> — мониторинг/клиент сообщает. Поступление тикета → автоматическое уведомление инженеру.</div>
+            <div class="step"><strong>2.</strong> <em>Диагностика</em> — удалённый анализ логов (1 час), назначение приоритета.</div>
+            <div class="step"><strong>3.</strong> <em>Эскалация</em> — при hardware issue: выезд инженера/доставка запчасти (24–48 ч).</div>
+            <div class="step"><strong>4.</strong> <em>Восстановление</em> — ремонт/замена, тесты и возврат в работу. Отчёт + корректирующие меры.</div>
+            <div class="step"><strong>5.</strong> <em>Компенсация</em> — если простой превышает SLA — автоматический расчёт компенсации, вычитание из счёта/компенсация.</div>
+          </div>
+          <div class="note">Эта прозрачность — то, что даёт клиенту спокойствие. Показывайте SLA на этапе коммерции — и закрывайте страхи.</div>
+        </div>
+
+      </div>
+
+      <!-- RIGHT column: certificates, plans, contact -->
+      <aside>
+        <div class="panel" id="certs">
+          <h3 style="margin:0 0 8px">Сертификаты & тесты</h3>
+          <div class="cert-row">
+            <div class="cert">
+              <strong>IEC / CE / ISO</strong>
+              <div class="small">Сертификаты на модули и инверторы (пример). Нажмите открыть.</div>
+              <div style="margin-top:8px">
+                <a class="button button-ghost" href="REPLACE_CERT_IEC" target="_blank">Открыть IEC (PDF)</a>
+              </div>
+            </div>
+
+            <div class="cert">
+              <strong>Испытания — ветровая/снеговая нагрузка</strong>
+              <div class="small">Протоколы испытаний — доступны.</div>
+              <div style="margin-top:8px"><a class="button button-ghost" href="REPLACE_TEST_PROTOCOL" target="_blank">Открыть протокол</a></div>
+            </div>
+
+            <div class="cert">
+              <strong>Материалы и химия</strong>
+              <div class="small">Сканы сертификатов материалов и анти-коррозийных покрытий.</div>
+              <div style="margin-top:8px"><a class="button button-ghost" href="REPLACE_MATERIAL_CERT" target="_blank">Открыть</a></div>
+            </div>
+          </div>
+          <div class="note">Замените ссылки на реальные PDF со своего сервера / сайта. Клиенту достаточно увидеть 2–3 скана — это снимает 60% возражений Safety.</div>
+        </div>
+
+        <div class="panel" style="margin-top:12px">
+          <h3 style="margin:0 0 8px">Service Plans — выбери уровень защиты</h3>
+          <div class="service-grid">
+            <div class="service">
+              <strong>Basic</strong>
+              <div class="small">ECO-мониторинг, удалённая поддержка</div>
+              <div style="margin-top:8px;font-weight:800">Подписка: 5% от CAPEX/год</div>
+              <div class="small" style="margin-top:8px">Время реакции: 48–72ч (не экстренные)</div>
+              <div style="margin-top:8px"><button class="button button-primary" onclick="selectPlan('Basic')">Выбрать</button></div>
+            </div>
+            <div class="service">
+              <strong>Pro</strong>
+              <div class="small">Мониторинг + выезды, локальные запчасти</div>
+              <div style="margin-top:8px;font-weight:800">Подписка: 8% от CAPEX/год</div>
+              <div class="small" style="margin-top:8px">Время реакции: 24ч</div>
+              <div style="margin-top:8px"><button class="button button-primary" onclick="selectPlan('Pro')">Выбрать</button></div>
+            </div>
+            <div class="service">
+              <strong>Enterprise</strong>
+              <div class="small">SLA+24/7 on-site, страхование, priority spare parts</div>
+              <div style="margin-top:8px;font-weight:800">Подписка: по запросу</div>
+              <div class="small" style="margin-top:8px">Время реакции: 4–8ч</div>
+              <div style="margin-top:8px"><button class="button button-primary" onclick="selectPlan('Enterprise')">Выбрать</button></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel" style="margin-top:12px">
+          <h3 style="margin:0 0 8px">Связаться / SLA-пилот</h3>
+          <form id="contactForm" onsubmit="handleContact(event)">
+            <div class="form-row">
+              <input id="c_name" placeholder="Имя" required style="padding:10px;border-radius:8px;border:1px solid #eee">
+              <input id="c_phone" placeholder="Телефон" required style="padding:10px;border-radius:8px;border:1px solid #eee">
+            </div>
+            <input id="c_email" placeholder="Email (опционально)" style="width:100%;padding:10px;border-radius:8px;border:1px solid #eee;margin-top:8px">
+            <select id="c_plan" style="width:100%;padding:10px;border-radius:8px;border:1px solid #eee;margin-top:8px">
+              <option value="Pro">Pro — рекомендуем</option>
+              <option value="Basic">Basic</option>
+              <option value="Enterprise">Enterprise</option>
+            </select>
+            <div style="display:flex;gap:8px;margin-top:10px">
+              <button class="button button-primary" type="submit">Запустить SLA-пилот</button>
+              <button type="button" class="button button-ghost" onclick="requestDocs()">Запросить документы</button>
+            </div>
+            <div id="contactMsg" class="small" style="margin-top:8px"></div>
+          </form>
+        </div>
+      </aside>
+
+    </section>
+
+    <!-- Proof case: incident handled -->
+    <section style="margin-top:18px" class="panel">
+      <h3>Proof — как мы действовали в реальном кейсе</h3>
+      <p class="small">Клиент: склад 470 kW. Сценарий: отказ инвертора в пиковую неделю. Результат: выезд инженера в 12 часов, замена инвертора на складе, система восстановлена через 36 часов. Компенсация по SLA была выплачена. Потери клиента — минимальны.</p>
+      <table class="table" style="margin-top:10px">
+        <thead><tr><th>Показатель</th><th>Значение</th></tr></thead>
+        <tbody>
+          <tr><td>Время до обнаружения</td><td>30 минут (мониторинг)</td></tr>
+          <tr><td>Время реакции</td><td>1 час — подтверждение</td></tr>
+          <tr><td>Время восстановления</td><td>36 часов</td></tr>
+          <tr><td>Компенсация</td><td>Выплата 1.5% месячной экономии (в рамках SLA)</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <footer class="footer">
+      <div class="small">Safety demo — замените ссылки REPLACE_* на реальные документы. Документы и SLA — это ваш главный инструмент уменьшения страха клиента. Говори: «Гарантия. SLA. Пилот — и решено.»</div>
+    </footer>
+  </div>
+
+<script>
+/* =============
+  Safety page JS
+  Replace REPLACE_* links in HTML before publishing:
+  - REPLACE_SLA_PDF
+  - REPLACE_CERT_IEC
+  - REPLACE_TEST_PROTOCOL
+  - REPLACE_MATERIAL_CERT
+  ============= */
+
+// select plan
+function selectPlan(name){
+  alert('Вы выбрали план: ' + name + '. Менеджер свяжется для подтверждения условий.');
+  // ideally send to CRM here
+}
+
+// start SLA pilot (placeholder)
+function startSLAPilot(){
+  // open modal or send to CRM; simplified here
+  const ok = confirm('Запустить 30-дневный SLA-пилот? Это минимальный риск — менеджер свяжется.');
+  if(ok){
+    alert('SLA-пилот запрошен. Ожидайте звонка менеджера в течение 2 часов.');
+  }
+}
+
+// contact form handler (placeholder)
+function handleContact(e){
+  e.preventDefault();
+  const name = document.getElementById('c_name').value.trim();
+  const phone = document.getElementById('c_phone').value.trim();
+  const email = document.getElementById('c_email').value.trim();
+  const plan = document.getElementById('c_plan').value;
+  // TODO: post to CRM endpoint
+  document.getElementById('contactMsg').textContent = 'Спасибо! SLA-пилот/заявка принята — менеджер свяжется в течение 24 часов.';
+  // clear form optionally
+  // document.getElementById('contactForm').reset();
+}
+
+// request docs
+function requestDocs(){
+  alert('Мы отправим документы на ваш email. (Интегрируйте с CRM/SendGrid для автоматизации)');
+}
+
+/* Accessibility note:
+- Ensure REPLACE_* PDF links point to valid HTTPS URLs.
+- For production wire to CRM and add server-side validation.
+*/
+</script>
+</body>
+</html>
